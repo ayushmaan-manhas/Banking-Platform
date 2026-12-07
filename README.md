@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BankTech: a full-stack digital bank built on Laravel 12
 
 A digital bank built from scratch, with no third-party banking API behind it. People apply online, a bank employee reviews the application, and approved customers get a German IBAN, virtual and physical debit cards, SEPA / SEPA Instant / SWIFT payments, a real-time ledger, notifications and a support desk. Every euro moves through a **double-entry ledger**. Every money action needs a **single-use, PIN-unlocked token**. One **versioned JSON API** serves both the web app and a future mobile app.
@@ -504,3 +505,7 @@ See the next section.
 ---
 
 Built by a backend engineer as a portfolio project. Feedback and questions are welcome.
+=======
+# Banking-Platform
+Senior-level backend architecture    Card issuance and management workflows    Premium frontend implementation    Secure API integrations
+>>>>>>> origin/main
